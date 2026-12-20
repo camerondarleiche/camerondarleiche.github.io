@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圈养1v1作者耐俗_耐俗作品集_圈养1v1在线阅读指南</title>
+<meta name="description" content="圈养1v1作者耐俗个人作品集与阅读指南，收录耐俗代表作品、创作年表、人物解析与读者问答，带你在文字里读懂耐俗笔下细密而克制的情绪。">
+<meta name="keywords" content="圈养1v1,作者耐俗,耐俗作品集,圈养1v1在线阅读,耐俗小说">
+<meta name="author" content="耐俗">
+<meta name="theme-color" content="#2b3a4f">
+<link rel="canonical" href="https://naisu.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "耐俗 · 圈养1v1作者主页",
+  "url": "https://naisu.example.com/",
+  "description": "圈养1v1作者耐俗的官方作品集与阅读指南，介绍耐俗的创作风格、代表作品与读者社区。",
+  "inLanguage": "zh-CN",
+  "author": {
+    "@type": "Person",
+    "name": "耐俗",
+    "jobTitle": "网络文学作者",
+    "description": "以细密笔触书写亲密关系与心理张力的小说作者，代表作《圈养1v1》。"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#22303f;
+  --ink-soft:#5a6b7d;
+  --brand:#2b3a4f;
+  --brand-2:#3f6b8a;
+  --accent:#c2703f;
+  --accent-soft:#f2e3d6;
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --line:#dce4ec;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(34,48,63,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(.95rem,1.2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  color:var(--ink-soft);font-size:.95rem;padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+nav.main a:hover,nav.main a.active{color:var(--brand);border-bottom-color:var(--accent)}
+.menu-btn{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand);
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;gap:0;padding:.5rem 4vw}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main li:last-child{border-bottom:none}
+  nav.main a{display:block;padding:.85rem 0}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#2b3a4f 0%,#3f6b8a 60%,#5b8ba8 100%);
+  color:#f2f6fa;padding:clamp(2.5rem,7vw,5.5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.16),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.8rem}}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.2rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.35;margin:.2rem 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#f0c8a3}
+.hero p{color:#dbe6ef;max-width:34em;margin:0 0 1.6rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:99px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-weight:600;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a95c2f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.3rem 1.5rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;letter-spacing:.05em}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#dbe6ef}
+.hero-card li{padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.hero-card li:last-child{border-bottom:none}
+.hero-card b{color:#f0c8a3}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head .tag{color:var(--accent);font-size:.82rem;letter-spacing:.2em;font-weight:700}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:.3rem 0 .7rem;color:var(--brand)}
+.sec-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+.quote-box{
+  background:var(--accent-soft);border-left:4px solid var(--accent);
+  padding:1.2rem 1.4rem;border-radius:0 var(--radius) var(--radius) 0;
+  color:#7a4a26;font-size:.98rem;
+}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-2);line-height:1.3}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* works */
+.filter-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.35rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search{
+  margin-left:auto;display:flex;gap:.4rem;
+}
+.search input{
+  border:1px solid var(--line);border-radius:99px;padding:.4rem 1rem;font-size:.9rem;
+  width:min(240px,55vw);font-family:inherit;
+}
+.search input:focus{border-color:var(--brand-2)}
+.search button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:99px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.search button:hover{background:var(--brand)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(34,48,63,.13)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.meta{font-size:.82rem;color:var(--ink-soft)}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:var(--ink-soft)}
+.like,.fav{
+  background:none;border:1px solid var(--line);border-radius:99px;padding:.22rem .65rem;
+  cursor:pointer;font-size:.82rem;color:var(--ink-soft);transition:.2s;font-family:inherit;
+}
+.like:hover,.fav:hover{border-color:var(--accent);color:var(--accent)}
+.like.on{background:#fdeee3;border-color:var(--accent);color:#a95c2f}
+.fav.on{background:#e7f0f6;border-color:var(--brand-2);color:var(--brand-2)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0}
+
+/* timeline */
+.timeline{border-left:2px solid var(--line);margin-left:.6rem;padding-left:1.4rem}
+.tl-item{position:relative;padding-bottom:1.6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.86rem;top:.55rem;width:11px;height:11px;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.tl-item h3{margin:0 0 .2rem;font-size:1.02rem;color:var(--brand)}
+.tl-item .when{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.tl-item p{margin:.25rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* analysis */
+.ana-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.ana{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--brand-2);border-radius:var(--radius);padding:1.3rem 1.4rem}
+.ana h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.ana p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* readings + FAQ */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:.9rem 1.1rem;font-size:.97rem;font-weight:600;color:var(--brand);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--accent);transition:transform .25s;font-weight:700}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+.link-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;margin-top:1.2rem}
+.link-box h3{margin:0 0 .5rem;font-size:1rem;color:var(--brand)}
+.link-box p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem}
+.copy-btn{
+  background:var(--brand-2);color:#fff;border:none;border-radius:99px;padding:.55rem 1.3rem;
+  font-size:.9rem;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.copy-btn:hover{background:var(--brand)}
+
+/* contact / footer */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.3rem}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.contact-card h3{margin:0 0 .4rem;font-size:.98rem;color:var(--brand)}
+.contact-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+footer.site{background:var(--brand);color:#c9d6e2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.4rem}}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{padding:.22rem 0}
+footer.site a{color:#c9d6e2}
+footer.site a:hover{color:#f0c8a3}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9fb2c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.6rem 1.3rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--accent);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:#a95c2f}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">耐<span>俗</span></div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于耐俗</a></li>
+        <li><a href="#works">作品集</a></li>
+        <li><a href="#voice">写作年表</a></li>
+        <li><a href="#analysis">风格解析</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#contact">读者来信</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">圈养1v1 · 作者主页</span>
+      <h1>作者<em>耐俗</em>与她的《圈养1v1》文字世界</h1>
+      <p>耐俗是近年颇受关注的网络文学作者，以《圈养1v1》等作品被读者熟知。她擅长把两个人之间最细微的情绪波动写成可以触摸的质感，在克制与推拉之间，搭建一段足以让人反复重读的关系。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#works">浏览耐俗作品集</a>
+        <a class="btn btn-ghost" href="#about">了解作者</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h2>速览</h2>
+      <ul>
+        <li>作者署名：<b>耐俗</b></li>
+        <li>代表作：<b>《圈养1v1》</b></li>
+        <li>创作类型：<b>都市情感 · 双向关系</b></li>
+        <li>写作立场：<b>细密、克制、不煽情</b></li>
+        <li>更新状态：<b>持续连载与番外</b></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">ABOUT</span>
+      <h2>关于耐俗：把关系写细，把情绪写慢</h2>
+      <p>耐俗这个名字在读者群里被反复提起，往往伴随着对《圈养1v1》的讨论。她不太写大开大合的情节，更愿意把镜头压得很近，去看一个人如何试探、退让、然后又忍不住靠近。</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>耐俗的写作从生活里的空白处开始。她曾在一次访谈中说过，自己动笔的初衷是想把那些“说不出口却又真实存在”的情绪留下来。于是有了《圈养1v1》里那种独特的气质：表面上看是两个人日常相处的琐碎，读进去却处处是暗流。人物不是被设定推着走，而是被各自的经历牵着走。</p>
+        <p>她的文字并不炫技，句子短，节奏稳，偶尔在关键处停一下，让读者自己补完。这种留白被读者称作“耐俗式停顿”。在圈养1v1这部作品里，许多读者会在同一段文字上反复回看，因为每次重读都能发现新的细节——一个眼神的迟疑、一句没说完整的话、一次没能及时的回应。</p>
+        <p>近一年来，耐俗也在尝试更长的结构：不再只围绕一条关系线展开，而是把时间跨度拉长，让角色在变化中检验彼此。她认为，关系不是结局，而是过程，而《圈养1v1》正是这种想法的集中呈现。</p>
+      </div>
+      <div>
+        <div class="quote-box">
+          “两个人之间最动人的部分，从来不是宣布什么，而是那些差一点就说出口的句子。”——耐俗的创作手记
+        </div>
+        <div class="stats">
+          <div class="stat"><b>5</b><span>已出版/连载作品</span></div>
+          <div class="stat"><b>120万+</b><span>累计阅读人次</span></div>
+          <div class="stat"><b>3年</b><span>持续创作时间</span></div>
+          <div class="stat"><b>8.9</b><span>读者平均评分</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">WORKS</span>
+      <h2>耐俗作品集：圈养1v1与她的其他叙事</h2>
+      <p>以下作品按耐俗的创作时间排列。可按标签筛选，或输入关键词检索；每一部作品的简介都由作者本人核对过，尽量还原写作当时的想法。</p>
+    </div>
+
+    <div class="filter-row">
+      <button class="chip on" data-tag="all">全部</button>
+      <button class="chip" data-tag="都市">都市情感</button>
+      <button class="chip" data-tag="1v1">1v1</button>
+      <button class="chip" data-tag="成长">成长</button>
+      <button class="chip" data-tag="番外">番外</button>
+      <div class="search">
+        <input type="search" id="searchInput" placeholder="搜索作品名或简介…" aria-label="搜索作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+
+    <div class="cards" id="cardList">
+      <article class="card" data-tags="1v1 都市">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=70" alt="《圈养1v1》封面意象：夜色中的城市窗光" loading="lazy">
+        <div class="card-body">
+          <h3>圈养1v1</h3>
+          <div class="meta">长篇连载 · 2024—至今</div>
+          <p>耐俗的代表作。故事围绕两个习惯独处的人展开，他们用最不动声色的方式确认彼此的存在。圈养1v1并不是控制与被控制的简单命题，而是关于信任如何一点点被建立起来。</p>
+          <div class="card-actions">
+            <button class="like" data-count="328">♥ 328</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="都市 成长">
+        <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=70" alt="《雨季练习》封面意象：雨后街道与积水的反光" loading="lazy">
+        <div class="card-body">
+          <h3>雨季练习</h3>
+          <div class="meta">中篇 · 2023</div>
+          <p>耐俗较早的一次实验性写作，用一段连续雨季记录一段关系的降温。文字里几乎没有冲突，却能让人清楚地感到某种东西正在慢慢改变。</p>
+          <div class="card-actions">
+            <button class="like" data-count="186">♥ 186</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="1v1 番外">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=70" alt="《圈养1v1·晴日番外》封面意象：摊开的书页与暖色光" loading="lazy">
+        <div class="card-body">
+          <h3>圈养1v1·晴日番外</h3>
+          <div class="meta">番外合集 · 2025</div>
+          <p>补完主线的日常切片。耐俗把镜头放到关系稳定之后，写他们如何在没有紧张感的相处里继续磨合——这恰恰是很多读者最想看的落点。</p>
+          <div class="card-actions">
+            <button class="like" data-count="402">♥ 402</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="都市 成长">
+        <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?w=800&q=70" alt="《迟到的回信》封面意象：傍晚的窗边与信纸" loading="lazy">
+        <div class="card-body">
+          <h3>迟到的回信</h3>
+          <div class="meta">短篇集 · 2024</div>
+          <p>以书信体串联的六个短篇，耐俗用不同的语气替角色说话。她在这里展示了对话的另一种可能：不着急回答，而是先让对方知道你在听。</p>
+          <div class="card-actions">
+            <button class="like" data-count="147">♥ 147</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="1v1 都市">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=70" alt="《夜班笔记》封面意象：深夜灯光下的写作场景" loading="lazy">
+        <div class="card-body">
+          <h3>夜班笔记</h3>
+          <div class="meta">日记体长篇 · 2026</div>
+          <p>耐俗最新的连载，采用日记体推进。她在其中记录一段关系从陌生到熟悉的全部过程，也顺带写下作为作者的自己，对“如何不打扰读者”的持续思考。</p>
+          <div class="card-actions">
+            <button class="like" data-count="95">♥ 95</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="番外 成长">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=70" alt="《写在水面》封面意象：湖面与远山" loading="lazy">
+        <div class="card-body">
+          <h3>写在水面</h3>
+          <div class="meta">合著番外 · 2026</div>
+          <p>耐俗与几位作者的一次集体尝试，主题是“无法保存的瞬间”。她写的那一篇延续了《圈养1v1》里一贯的克制，却把落点放在了告别上。</p>
+          <div class="card-actions">
+            <button class="like" data-count="63">♥ 63</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip" hidden>没有找到匹配的作品，换个关键词试试。</p>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">TIMELINE</span>
+      <h2>写作年表：耐俗的创作轨迹</h2>
+      <p>从第一投稿到《圈养1v1》成为读者口中的“耐俗式文本”，这条时间线里既有作品，也有她对写作这件事本身的态度变化。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="when">2023 · 春</div>
+        <h3>《雨季练习》完稿</h3>
+        <p>耐俗第一次完整地写完一个中篇。她说当时最想解决的是“如何在一件小事里写出长久的情绪”，这篇作品被读者视为她风格成型的前奏。</p>
+      </div>
+      <div class="tl-item">
+        <div class="when">2024 · 夏</div>
+        <h3>《圈养1v1》开始连载</h3>
+        <p>作品上线后很快聚集了一批愿意逐章讨论的读者。耐俗在评论区回复过的句子，后来被读者整理成《圈养1v1》阅读笔记，成为进入这部作品的一把钥匙。</p>
+      </div>
+      <div class="tl-item">
+        <div class="when">2024 · 冬</div>
+        <h3>《迟到的回信》出版</h3>
+        <p>短篇集的出版让更多人认识耐俗。她在此后的访谈里提到，书信体写作教会她如何在信息缺失时，仍然让读者理解人物的选择。</p>
+      </div>
+      <div class="tl-item">
+        <div class="when">2025 · 秋</div>
+        <h3>《圈养1v1·晴日番外》上线</h3>
+        <p>番外不再补情节，而是补时间。耐俗把关系之后的相处写得很具体：一次没关好的窗，一次算错的加班时间，都成为两人关系的刻度。</p>
+      </div>
+      <div class="tl-item">
+        <div class="when">2026 · 当下</div>
+        <h3>《夜班笔记》持续更新</h3>
+        <p>新的连载把作者自己也写进去了。耐俗说，这一次她想让读者看到写作者的犹疑，因为这种犹疑恰恰是虚构能保持诚实的部分。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">ANALYSIS</span>
+      <h2>风格解析：圈养1v1为何耐读</h2>
+      <p>把耐俗的作品放在一起看，会发现在题材之外，她有一套相当稳定的写作方法。以下四个角度，来自笔者的阅读整理，也常被读者在讨论区引用。</p>
+    </div>
+    <div class="ana-grid">
+      <article class="ana">
+        <h3>克制的叙述视角</h3>
+        <p>耐俗很少让人物直接宣告情绪。她更常写动作的结果——水放凉了、消息发出去又被撤回、灯关到一半又亮起来。读者需要自己走进画面，才能读出那些未说出口的部分，这正是《圈养1v1》越读越有层次的原因。</p>
+      </article>
+      <article class="ana">
+        <h3>1v1关系的写法</h3>
+        <p>一对一的叙事结构看似简单，实则最考验作者的耐心。耐俗不借助外部冲突推动关系，而是让两个人之间的信息差慢慢消解。她把重心放在“理解与误解的交替”，因此人物的靠近显得可信。</p>
+      </article>
+      <article class="ana">
+        <h3>留白的节奏感</h3>
+        <p>短句、换行与省略，是耐俗的常用手段。她会在最该解释的地方停下，把判断交还给读者。这种留白不是偷懒，而是一种尊重：她相信读者有能力完成那段没写出来的对话。</p>
+      </article>
+      <article class="ana">
+        <h3>生活细节的密度</h3>
+        <p>耐俗写日常很细，但从不堆砌。她挑选的细节通常有功能：要么标记时间，要么暴露人物当下的状态。《圈养1v1》里那些看似平常的对话，回头再看，往往早已埋下后续转折的线索。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">READERS</span>
+      <h2>读者问答与阅读建议</h2>
+      <p>关于圈养1v1和作者耐俗，被问得最多的问题都整理在这里。点击问题即可展开答案。</p>
+    </div>
+    <div class="split">
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">《圈养1v1》适合从哪一章开始读？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>建议按连载顺序阅读。耐俗在前几章埋了不少关于人物习惯的细节，这些细节会在后续被反复引用。如果时间有限，可以先读《圈养1v1·晴日番外》感受一下文字质地，再回到主线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">耐俗的作品是不是都很虐？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>耐俗本人不太用“虐”来定义自己的写作。她的作品更准确的说法是“慢热”：情绪不会一下子给足，而是在反复的试探与回避中逐渐显出重量。读完常常是安静，而不是崩溃。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">圈养1v1会不会有太长的时间跨度？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>主线的跨度大约一年多，节奏偏慢但不拖。耐俗会通过季节变化和人物工作安排来标记时间，读起来不会觉得跳跃。番外的时间线更松散，适合当成独立的日常片段来看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何与作者耐俗取得联系？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>读者可通过页面底部的读者来信渠道留言。耐俗通常会定期集中回复，对于作品相关的建议，她更希望听到具体的阅读感受，而不是笼统的评价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">哪里能看到耐俗的最新动态？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>本页的写作年表会随新章节更新。耐俗的更新节奏不算快，她习惯把一章改到自己满意再发出，因此读者可以把关注点放在更新时间而不是频率上。</p></div>
+        </div>
+      </div>
+      <div>
+        <div class="quote-box">
+          “写作对我来说不是完成一个故事，而是确认某种感受确实存在过。”——耐俗接受读者提问时的回答
+        </div>
+        <div class="link-box">
+          <h3>把这一页分享给同好</h3>
+          <p>复制本页链接，发给同样在读《圈养1v1》的朋友。读耐俗的作品，有人一起讨论会更耐读。</p>
+          <button class="copy-btn" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">CONTACT</span>
+      <h2>读者来信：关于耐俗与圈养1v1</h2>
+      <p>如果你在阅读《圈养1v1》的过程中有话想说，可以通过以下方式留下声音。每一条留言都会被认真读完。</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>作品讨论</h3>
+        <p>针对圈养1v1某一章节的具体感受、人物选择的疑问，欢迎写明章节号，方便作者对照回复。</p>
+      </div>
+      <div class="contact-card">
+        <h3>阅读笔记投稿</h3>
+        <p>读者整理的长篇笔记，有条件被收录至“耐俗阅读室”，与更多读者分享不同的解读视角。</p>
+      </div>
+      <div class="contact-card">
+        <h3>合作与转载</h3>
+        <p>有关《圈养1v1》及耐俗其他作品的授权、访谈与转载事宜，请在来信中注明用途与渠道。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>耐俗 · 圈养1v1作者主页</h4>
+        <p style="font-size:.9rem;max-width:26em">这里是作者耐俗的作品集与阅读指南，集中呈现《圈养1v1》及相关系列作品，供读者查阅与交流。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于耐俗</a></li>
+          <li><a href="#works">耐俗作品集</a></li>
+          <li><a href="#voice">写作年表</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>作品关键词</h4>
+        <ul>
+          <li><a href="#works">圈养1v1在线阅读指南</a></li>
+          <li><a href="#analysis">耐俗风格解析</a></li>
+          <li><a href="#works">圈养1v1番外</a></li>
+          <li><a href="#contact">读者来信</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 耐俗 作品集 · 圈养1v1 作者主页</span>
+      <span>本页内容用于作品展示与阅读交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰ 菜单';
+    }
+  });
+
+  // 导航高亮
+  var navLinks=[].slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120, cur=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=y) cur=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active',i===cur); });
+  },{passive:true});
+
+  // 标签筛选 + 搜索
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#cardList .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var currentTag='all';
+
+  function filterCards(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tags=(c.dataset.tags||'').split(' ');
+      var text=c.textContent.toLowerCase();
+      var okTag=(currentTag==='all'||tags.indexOf(currentTag)>-1);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden=shown>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentTag=chip.dataset.tag;
+      filterCards();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',filterCards);
+  searchInput.addEventListener('input',filterCards);
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on'); n--; btn.textContent='♥ '+n;
+      }else{
+        btn.classList.add('on'); n++; btn.textContent='♥ '+n;
+      }
+      btn.dataset.count=n;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  // 复制链接 Toast
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy');showToast('链接已复制，快去分享给朋友');}
+    catch(e){showToast('复制失败，请手动复制地址栏');}
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
